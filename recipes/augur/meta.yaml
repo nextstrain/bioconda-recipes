@@ -9,7 +9,7 @@ source:
   sha256: 9e0b422d8e43fe4221a5ebc04482e531b54563fb78ca89fdd4792aa25bc9a61f
 
 build:
-  number: 0
+  number: 1
   noarch: python
   entry_points:
     - augur = augur.__main__:main
@@ -46,7 +46,7 @@ requirements:
     - iqtree
     - mafft
     - raxml
-    - vcftools
+    - vcftools >=0.1.16 pl*
     - sqlite >=3.39,<4
     - seqkit
 
